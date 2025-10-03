@@ -1,0 +1,25 @@
+{
+  "timestamp": "2025-10-03T09:36:27.245Z",
+  "requestId": "req_1759484185318_fioqyygyq_round1",
+  "model": "moonshotai/kimi-k2-0905",
+  "content": [
+    {
+      "type": "text",
+      "text": "我将深入分析这位小红书博主的内容策略。让我先访问他的主页，收集相关数据。"
+    },
+    {
+      "type": "tool_use",
+      "id": "functions.browser_navigate:0",
+      "name": "browser_navigate",
+      "input": {
+        "url": "https://www.xiaohongshu.com/user/profile/5ba8fdf87b68100001c20107"
+      }
+    }
+  ],
+  "stopReason": "tool_use",
+  "usage": {
+    "inputTokens": 3749,
+    "outputTokens": 59
+  },
+  "durationMs": 1926
+}

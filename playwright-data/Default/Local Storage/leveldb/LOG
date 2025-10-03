@@ -1,0 +1,6 @@
+2025/10/02-01:24:06.443 41420f2 Reusing MANIFEST /Users/user/claudePrompt/xiaohongshu-agent/playwright-data/Default/Local Storage/leveldb/MANIFEST-000001
+2025/10/02-01:24:06.444 41420f2 Recovering log #3
+2025/10/02-01:24:06.445 41420f2 Reusing old log /Users/user/claudePrompt/xiaohongshu-agent/playwright-data/Default/Local Storage/leveldb/000003.log 
+2025/10/02-01:32:08.133 41420f5 Level-0 table #5: started
+2025/10/02-01:32:08.138 41420f5 Level-0 table #5: 31488 bytes OK
+2025/10/02-01:32:08.152 41420f5 Delete type=0 #3

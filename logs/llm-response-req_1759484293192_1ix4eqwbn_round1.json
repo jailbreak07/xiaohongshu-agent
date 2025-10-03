@@ -1,0 +1,25 @@
+{
+  "timestamp": "2025-10-03T09:38:14.971Z",
+  "requestId": "req_1759484293192_1ix4eqwbn_round1",
+  "model": "moonshotai/kimi-k2-0905",
+  "content": [
+    {
+      "type": "text",
+      "text": "我来帮你深入研究Anthropic的Sonnet4.5模型。让我先访问Anthropic的官方网站获取最新信息。"
+    },
+    {
+      "type": "tool_use",
+      "id": "functions.browser_navigate:0",
+      "name": "browser_navigate",
+      "input": {
+        "url": "https://www.anthropic.com"
+      }
+    }
+  ],
+  "stopReason": "tool_use",
+  "usage": {
+    "inputTokens": 3739,
+    "outputTokens": 42
+  },
+  "durationMs": 1778
+}

@@ -1,0 +1,25 @@
+{
+  "timestamp": "2025-10-03T09:38:51.091Z",
+  "requestId": "req_1759484293192_1ix4eqwbn_round6",
+  "model": "moonshotai/kimi-k2-0905",
+  "content": [
+    {
+      "type": "text",
+      "text": "Reddit也访问受限。让我查阅一些技术博客和开发者社区的评价。"
+    },
+    {
+      "type": "tool_use",
+      "id": "functions.browser_navigate:2",
+      "name": "browser_navigate",
+      "input": {
+        "url": "https://news.ycombinator.com/search?q=Claude%20Sonnet%204.5"
+      }
+    }
+  ],
+  "stopReason": "tool_use",
+  "usage": {
+    "inputTokens": 32911,
+    "outputTokens": 52
+  },
+  "durationMs": 9023
+}

@@ -1,0 +1,23 @@
+{
+  "timestamp": "2025-10-03T09:36:44.895Z",
+  "requestId": "req_1759484185318_fioqyygyq_round3",
+  "model": "moonshotai/kimi-k2-0905",
+  "content": [
+    {
+      "type": "text",
+      "text": "很好，我已经成功进入了第一篇置顶内容。现在让我详细查看这篇内容的具体信息和评论。"
+    },
+    {
+      "type": "tool_use",
+      "id": "functions.browser_snapshot:2",
+      "name": "browser_snapshot",
+      "input": {}
+    }
+  ],
+  "stopReason": "tool_use",
+  "usage": {
+    "inputTokens": 31261,
+    "outputTokens": 30
+  },
+  "durationMs": 11609
+}

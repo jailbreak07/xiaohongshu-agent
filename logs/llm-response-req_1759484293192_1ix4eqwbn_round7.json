@@ -1,0 +1,25 @@
+{
+  "timestamp": "2025-10-03T09:38:55.313Z",
+  "requestId": "req_1759484293192_1ix4eqwbn_round7",
+  "model": "moonshotai/kimi-k2-0905",
+  "content": [
+    {
+      "type": "text",
+      "text": "让我尝试直接访问Hacker News首页，看看是否有相关讨论。"
+    },
+    {
+      "type": "tool_use",
+      "id": "functions.browser_navigate:3",
+      "name": "browser_navigate",
+      "input": {
+        "url": "https://news.ycombinator.com"
+      }
+    }
+  ],
+  "stopReason": "tool_use",
+  "usage": {
+    "inputTokens": 32285,
+    "outputTokens": 31
+  },
+  "durationMs": 3211
+}

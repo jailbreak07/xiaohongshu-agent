@@ -1,0 +1,26 @@
+{
+  "llm": {
+    "provider": "openrouter",
+    "model": "moonshotai/kimi-k2-0905",
+    "apiKey": "${OPENROUTER_API_KEY}",
+    "maxTokens": 8192,
+    "temperature": 0.7,
+    "siteUrl": "${SITE_URL}",
+    "siteName": "${SITE_NAME}"
+  },
+  "tools": {
+    "playwright": {
+      "storageStatePath": "${XHS_AUTH_PATH}"
+    },
+    "write": {
+      "enabled": true,
+      "outputDir": "./outputs"
+    }
+  },
+  "ui": {
+    "type": "cli"
+  },
+  "prompts": {
+    "dir": "./prompts"
+  }
+}

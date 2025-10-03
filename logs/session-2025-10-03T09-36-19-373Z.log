@@ -1,0 +1,49 @@
+[2025-10-03T09:36:22.423Z] REQUEST req_1759484182423_owo8tkp1zbm - openrouter/moonshotai/kimi-k2-0905
+[2025-10-03T09:36:25.314Z] RESPONSE req_1759484182423_owo8tkp1zbm - 2891ms, tokens: 5977+197, stop: tool_use
+[2025-10-03T09:36:25.319Z] REQUEST req_1759484185318_fioqyygyq_round1 - openrouter/moonshotai/kimi-k2-0905
+[2025-10-03T09:36:27.245Z] RESPONSE req_1759484185318_fioqyygyq_round1 - 1926ms, tokens: 3749+59, stop: tool_use
+[2025-10-03T09:36:30.074Z] REQUEST req_1759484185318_fioqyygyq_round2 - openrouter/moonshotai/kimi-k2-0905
+[2025-10-03T09:36:31.945Z] RESPONSE req_1759484185318_fioqyygyq_round2 - 1871ms, tokens: 12777+45, stop: tool_use
+[2025-10-03T09:36:33.286Z] REQUEST req_1759484185318_fioqyygyq_round3 - openrouter/moonshotai/kimi-k2-0905
+[2025-10-03T09:36:44.895Z] RESPONSE req_1759484185318_fioqyygyq_round3 - 11609ms, tokens: 31261+30, stop: tool_use
+[2025-10-03T09:36:44.945Z] REQUEST req_1759484185318_fioqyygyq_round4 - openrouter/moonshotai/kimi-k2-0905
+[2025-10-03T09:36:54.976Z] RESPONSE req_1759484185318_fioqyygyq_round4 - 10031ms, tokens: 48756+31, stop: tool_use
+[2025-10-03T09:36:55.096Z] REQUEST req_1759484185318_fioqyygyq_round5 - openrouter/moonshotai/kimi-k2-0905
+[2025-10-03T09:36:58.594Z] RESPONSE req_1759484185318_fioqyygyq_round5 - 3498ms, tokens: 57578+46, stop: tool_use
+[2025-10-03T09:36:59.851Z] REQUEST req_1759484185318_fioqyygyq_round6 - openrouter/moonshotai/kimi-k2-0905
+[2025-10-03T09:37:06.689Z] RESPONSE req_1759484185318_fioqyygyq_round6 - 6838ms, tokens: 75379+14, stop: tool_use
+[2025-10-03T09:37:06.806Z] REQUEST req_1759484185318_fioqyygyq_round7 - openrouter/moonshotai/kimi-k2-0905
+[2025-10-03T09:37:11.663Z] RESPONSE req_1759484185318_fioqyygyq_round7 - 4857ms, tokens: 84007+47, stop: tool_use
+[2025-10-03T09:37:12.910Z] REQUEST req_1759484185318_fioqyygyq_round8 - openrouter/moonshotai/kimi-k2-0905
+[2025-10-03T09:37:16.011Z] RESPONSE req_1759484185318_fioqyygyq_round8 - 3101ms, tokens: 99839+6, stop: tool_use
+[2025-10-03T09:37:16.121Z] REQUEST req_1759484185318_fioqyygyq_round9 - openrouter/moonshotai/kimi-k2-0905
+[2025-10-03T09:37:54.969Z] RESPONSE req_1759484185318_fioqyygyq_round9 - 38848ms, tokens: 108499+1625, stop: tool_use
+[2025-10-03T09:37:54.972Z] REQUEST req_1759484185318_fioqyygyq_round10 - openrouter/moonshotai/kimi-k2-0905
+[2025-10-03T09:38:10.311Z] RESPONSE req_1759484185318_fioqyygyq_round10 - 15339ms, tokens: 108385+292, stop: end_turn
+[2025-10-03T09:38:10.327Z] TOOL launch_perspective_agent - SUCCESS (105010ms)
+[2025-10-03T09:38:10.329Z] REQUEST req_1759484290329_cr6uf755ib - openrouter/moonshotai/kimi-k2-0905
+[2025-10-03T09:38:13.190Z] RESPONSE req_1759484290329_cr6uf755ib - 2861ms, tokens: 7475+172, stop: tool_use
+[2025-10-03T09:38:13.193Z] REQUEST req_1759484293192_1ix4eqwbn_round1 - openrouter/moonshotai/kimi-k2-0905
+[2025-10-03T09:38:14.971Z] RESPONSE req_1759484293192_1ix4eqwbn_round1 - 1778ms, tokens: 3739+42, stop: tool_use
+[2025-10-03T09:38:17.899Z] REQUEST req_1759484293192_1ix4eqwbn_round2 - openrouter/moonshotai/kimi-k2-0905
+[2025-10-03T09:38:20.205Z] RESPONSE req_1759484293192_1ix4eqwbn_round2 - 2306ms, tokens: 11630+60, stop: tool_use
+[2025-10-03T09:38:22.207Z] REQUEST req_1759484293192_1ix4eqwbn_round3 - openrouter/moonshotai/kimi-k2-0905
+[2025-10-03T09:38:26.005Z] RESPONSE req_1759484293192_1ix4eqwbn_round3 - 3798ms, tokens: 21057+56, stop: tool_use
+[2025-10-03T09:38:26.908Z] REQUEST req_1759484293192_1ix4eqwbn_round4 - openrouter/moonshotai/kimi-k2-0905
+[2025-10-03T09:38:31.591Z] RESPONSE req_1759484293192_1ix4eqwbn_round4 - 4683ms, tokens: 34191+65, stop: tool_use
+[2025-10-03T09:38:36.169Z] REQUEST req_1759484293192_1ix4eqwbn_round5 - openrouter/moonshotai/kimi-k2-0905
+[2025-10-03T09:38:41.468Z] RESPONSE req_1759484293192_1ix4eqwbn_round5 - 5299ms, tokens: 32443+54, stop: tool_use
+[2025-10-03T09:38:42.068Z] REQUEST req_1759484293192_1ix4eqwbn_round6 - openrouter/moonshotai/kimi-k2-0905
+[2025-10-03T09:38:51.091Z] RESPONSE req_1759484293192_1ix4eqwbn_round6 - 9023ms, tokens: 32911+52, stop: tool_use
+[2025-10-03T09:38:52.102Z] REQUEST req_1759484293192_1ix4eqwbn_round7 - openrouter/moonshotai/kimi-k2-0905
+[2025-10-03T09:38:55.313Z] RESPONSE req_1759484293192_1ix4eqwbn_round7 - 3211ms, tokens: 32285+31, stop: tool_use
+[2025-10-03T09:38:56.236Z] REQUEST req_1759484293192_1ix4eqwbn_round8 - openrouter/moonshotai/kimi-k2-0905
+[2025-10-03T09:39:31.680Z] RESPONSE req_1759484293192_1ix4eqwbn_round8 - 35444ms, tokens: 48754+1438, stop: tool_use
+[2025-10-03T09:39:31.687Z] REQUEST req_1759484293192_1ix4eqwbn_round9 - openrouter/moonshotai/kimi-k2-0905
+[2025-10-03T09:39:42.764Z] RESPONSE req_1759484293192_1ix4eqwbn_round9 - 11077ms, tokens: 50062+349, stop: end_turn
+[2025-10-03T09:39:42.770Z] TOOL launch_perspective_agent - SUCCESS (89578ms)
+[2025-10-03T09:39:42.771Z] REQUEST req_1759484382770_bwrx487c41 - openrouter/moonshotai/kimi-k2-0905
+[2025-10-03T09:39:49.520Z] RESPONSE req_1759484382770_bwrx487c41 - 6750ms, tokens: 8932+296, stop: tool_use
+[2025-10-03T09:39:49.524Z] TOOL write - SUCCESS (1ms)
+[2025-10-03T09:39:49.526Z] REQUEST req_1759484389526_ft97ak66u4i - openrouter/moonshotai/kimi-k2-0905
+[2025-10-03T09:39:51.484Z] RESPONSE req_1759484389526_ft97ak66u4i - 1958ms, tokens: 9231+173, stop: end_turn

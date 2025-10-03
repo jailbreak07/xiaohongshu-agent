@@ -1,0 +1,19 @@
+{
+  "timestamp": "2025-10-03T09:37:06.689Z",
+  "requestId": "req_1759484185318_fioqyygyq_round6",
+  "model": "moonshotai/kimi-k2-0905",
+  "content": [
+    {
+      "type": "tool_use",
+      "id": "functions.browser_navigate_back:5",
+      "name": "browser_navigate_back",
+      "input": {}
+    }
+  ],
+  "stopReason": "tool_use",
+  "usage": {
+    "inputTokens": 75379,
+    "outputTokens": 14
+  },
+  "durationMs": 6838
+}

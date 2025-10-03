@@ -1,0 +1,35 @@
+{
+  "cookies": [
+    {
+      "name": "web_session",
+      "value": "YOUR_WEB_SESSION_VALUE",
+      "domain": ".xiaohongshu.com",
+      "path": "/",
+      "expires": 1735689600,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "a1",
+      "value": "YOUR_A1_VALUE",
+      "domain": ".xiaohongshu.com",
+      "path": "/",
+      "expires": 1735689600,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "webId",
+      "value": "YOUR_WEBID_VALUE",
+      "domain": ".xiaohongshu.com",
+      "path": "/",
+      "expires": 1735689600,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}

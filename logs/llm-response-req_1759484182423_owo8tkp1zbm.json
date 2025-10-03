@@ -1,0 +1,27 @@
+{
+  "timestamp": "2025-10-03T09:36:25.314Z",
+  "requestId": "req_1759484182423_owo8tkp1zbm",
+  "model": "moonshotai/kimi-k2-0905",
+  "content": [
+    {
+      "type": "text",
+      "text": "我先帮你研究这个头部大模型博主，然后再创作关于Sonnet4.5的小红书内容。\n\n让我先深入分析这个博主的运营策略和成功模式："
+    },
+    {
+      "type": "tool_use",
+      "id": "functions.launch_perspective_agent:0",
+      "name": "launch_perspective_agent",
+      "input": {
+        "description": "你是一个专注于AI和大模型领域的内容策略分析师，擅长分析科技博主的选题规律、内容结构和用户互动模式",
+        "perspective_name": "大模型博主内容策略分析",
+        "query": "请深入分析小红书博主https://www.xiaohongshu.com/user/profile/5ba8fdf87b68100001c20107的内容策略。重点关注：1）他最近10篇高点赞内容的选题类型和标题特点 2）内容结构和呈现方式（图文配比、排版风格）3）评论区用户最关心的问题和反馈 4）他如何平衡专业性和大众理解度 5）发布时间和频率规律。请用Markdown格式输出详细分析报告，控制在2000字以内。"
+      }
+    }
+  ],
+  "stopReason": "tool_use",
+  "usage": {
+    "inputTokens": 5977,
+    "outputTokens": 197
+  },
+  "durationMs": 2891
+}

@@ -1,0 +1,26 @@
+{
+  "timestamp": "2025-10-03T09:36:58.594Z",
+  "requestId": "req_1759484185318_fioqyygyq_round5",
+  "model": "moonshotai/kimi-k2-0905",
+  "content": [
+    {
+      "type": "text",
+      "text": "现在让我点击进入第二篇高点赞内容，收集更多数据样本："
+    },
+    {
+      "type": "tool_use",
+      "id": "functions.browser_click:4",
+      "name": "browser_click",
+      "input": {
+        "ref": "e185",
+        "element": "第二置顶内容：感谢小红书，获得这么多AI巨佬关注"
+      }
+    }
+  ],
+  "stopReason": "tool_use",
+  "usage": {
+    "inputTokens": 57578,
+    "outputTokens": 46
+  },
+  "durationMs": 3498
+}

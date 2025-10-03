@@ -1,0 +1,26 @@
+{
+  "timestamp": "2025-10-03T09:37:11.663Z",
+  "requestId": "req_1759484185318_fioqyygyq_round7",
+  "model": "moonshotai/kimi-k2-0905",
+  "content": [
+    {
+      "type": "text",
+      "text": "现在让我点击进入第三篇高点赞内容，继续收集数据："
+    },
+    {
+      "type": "tool_use",
+      "id": "functions.browser_click:6",
+      "name": "browser_click",
+      "input": {
+        "element": "云栖大会现场，脑子里全是token和OS…🥲",
+        "ref": "e341"
+      }
+    }
+  ],
+  "stopReason": "tool_use",
+  "usage": {
+    "inputTokens": 84007,
+    "outputTokens": 47
+  },
+  "durationMs": 4857
+}

@@ -1,0 +1,25 @@
+{
+  "timestamp": "2025-10-03T09:38:31.591Z",
+  "requestId": "req_1759484293192_1ix4eqwbn_round4",
+  "model": "moonshotai/kimi-k2-0905",
+  "content": [
+    {
+      "type": "text",
+      "text": "[{'type': 'text', 'text': '现在让我查看一些用户真实反馈和评价，我将在社交媒体和开发者社区寻找相关内容。'}]"
+    },
+    {
+      "type": "tool_use",
+      "id": "functions.browser_navigate:0",
+      "name": "browser_navigate",
+      "input": {
+        "url": "https://twitter.com/search?q=Claude%20Sonnet%204.5"
+      }
+    }
+  ],
+  "stopReason": "tool_use",
+  "usage": {
+    "inputTokens": 34191,
+    "outputTokens": 65
+  },
+  "durationMs": 4683
+}

@@ -1,0 +1,26 @@
+{
+  "timestamp": "2025-10-03T09:38:20.205Z",
+  "requestId": "req_1759484293192_1ix4eqwbn_round2",
+  "model": "moonshotai/kimi-k2-0905",
+  "content": [
+    {
+      "type": "text",
+      "text": "我看到Anthropic官网上提到了Claude Sonnet 4.5。让我点击进入Sonnet 4.5的详细页面获取更多信息。"
+    },
+    {
+      "type": "tool_use",
+      "id": "functions.browser_click:0",
+      "name": "browser_click",
+      "input": {
+        "element": "link \"Sonnet\" [ref=e406]",
+        "ref": "e406"
+      }
+    }
+  ],
+  "stopReason": "tool_use",
+  "usage": {
+    "inputTokens": 11630,
+    "outputTokens": 60
+  },
+  "durationMs": 2306
+}

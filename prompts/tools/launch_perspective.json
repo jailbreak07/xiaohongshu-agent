@@ -1,0 +1,26 @@
+{
+  "name": "launch_perspective_agent",
+  "description": "Launch a specialized sub-agent to analyze a Xiaohongshu account from a specific analytical perspective. The sub-agent will autonomously conduct research using web scraping tools and deliver a focused analysis document. Use this tool to parallelize research across multiple complementary analytical lenses.\n\nUsage notes:\n- Launch multiple perspective agents concurrently by making multiple tool calls in a single message to maximize efficiency\n- Each agent operates independently and cannot communicate with you during execution\n- The agent will return a single comprehensive analysis document addressing your query\n- Be specific in your description and query - the agent won't have access to prior conversation context\n- Ensure perspectives are non-overlapping to avoid redundant insights",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "perspective_name": {
+        "type": "string",
+        "description": "A clear, descriptive name for this analytical perspective. Examples: 'Content Strategy Analysis', 'User Engagement Patterns', 'Platform Algorithm Optimization', 'Writing Style Deconstruction'. This name will be used in the output filename and analysis title."
+      },
+      "description": {
+        "type": "string",
+        "description": "A concise one-sentence role definition for this perspective. This describes what hat the agent is wearing. Examples: 'You are a content strategy analyst specializing in viral social media patterns', 'You are a user psychology expert analyzing emotional resonance', 'You are a platform algorithm specialist examining recommendation triggers'. This will be used to construct the agent's system prompt."
+      },
+      "query": {
+        "type": "string",
+        "description": "A natural language task description for the agent. This should be written in plain, conversational language and include: (1) the target account to analyze (URL or identifier), (2) the specific research question or focus, and (3) output requirements. The query will be passed directly to the agent as their user message. Examples: '请分析小红书账号 https://www.xiaohongshu.com/user/profile/xxx (@BeautyHacks_101)，重点研究：他们的内容公式是什么？选题策略有什么规律？发布节奏是怎样的？请用 Markdown 格式输出分析报告，控制在 2000 tokens 以内。' The more specific and natural the query, the more focused and actionable the analysis will be."
+      }
+    },
+    "required": [
+      "perspective_name",
+      "description",
+      "query"
+    ]
+  }
+}

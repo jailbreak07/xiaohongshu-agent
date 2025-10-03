@@ -1,0 +1,23 @@
+{
+  "timestamp": "2025-10-03T09:36:54.976Z",
+  "requestId": "req_1759484185318_fioqyygyq_round4",
+  "model": "moonshotai/kimi-k2-0905",
+  "content": [
+    {
+      "type": "text",
+      "text": "现在让我回到主页，查看其他几篇高点赞内容，收集更多数据样本。"
+    },
+    {
+      "type": "tool_use",
+      "id": "functions.browser_navigate_back:3",
+      "name": "browser_navigate_back",
+      "input": {}
+    }
+  ],
+  "stopReason": "tool_use",
+  "usage": {
+    "inputTokens": 48756,
+    "outputTokens": 31
+  },
+  "durationMs": 10031
+}
